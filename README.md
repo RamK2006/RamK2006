@@ -44,12 +44,9 @@
   <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-#### 🔗 Web3, AI & DevOps
+#### 🔗 DevOps
 <p align="left">
-  <img src="https://img.shields.io/badge/Polygon-8247E5?style=for-the-badge&logo=polygon&logoColor=white" alt="Polygon" />
-  <img src="https://img.shields.io/badge/Smart_Contracts-2A2A2A?style=for-the-badge&logo=ethereum&logoColor=white" alt="Smart Contracts" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
 
 #### 🔧 Tools
